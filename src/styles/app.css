@@ -1,0 +1,61 @@
+/* ---------- Shell ---------- */
+.app{ min-height:100vh; }
+.sidebar{
+  width:240px; min-height:100vh; background:#fff; position:sticky; top:0;
+  padding:16px; display:flex; flex-direction:column;
+}
+.sidebar.collapsed{ width:76px; }
+
+.brand{ margin-bottom:18px; line-height:1; }
+.brand-top{ font-weight:800; font-size:18px; letter-spacing:.5px; }
+.brand-bottom{ font-weight:800; font-size:18px; letter-spacing:.5px; margin-top:-2px; }
+
+.nav-link{ color:#475569; border-radius:10px; }
+.nav-link.active{ color:var(--brand); font-weight:600; background:#f3f5ff; }
+.nav-link + .nav-link{ margin-top:6px; }
+
+.main{ display:flex; flex-direction:column; flex:1; }
+.topbar{
+  height:56px; display:flex; align-items:center; gap:12px; padding:0 12px;
+  background:#fff; position:sticky; top:0; z-index:5;
+}
+.content{ max-width:1200px; margin:0 auto; width:100%; }
+
+/* ---------- Auth ---------- */
+.auth-wrap{
+  min-height:100vh; padding:24px;
+  background: radial-gradient(800px 320px at 70% -120px, #e9e4ff 0%, #f7f7ff 50%, #ffffff 100%);
+}
+.auth{ width:min(420px, 100%); }
+
+/* ---------- Widgets ---------- */
+.kpi-value{ font-size:28px; font-weight:700; }
+.kpi-label{ color:var(--muted); font-size:12px; }
+
+.invoice-paper{ background:#fff; }
+
+/* ---------- Print (Download) ---------- */
+@media print{
+  .sidebar,.topbar{ display:none !important; }
+  body{ background:#fff; }
+  .content{ margin:0; }
+  .invoice-paper{ box-shadow:none; border:0; }
+}
+
+/* ---------- Responsiveness ---------- */
+@media (max-width: 992px){
+  .sidebar{ width:200px; }
+}
+@media (max-width: 768px){
+  .sidebar{ display:none; }
+  .topbar{ position:sticky; top:0; }
+  .content{ padding:12px !important; }
+  .kpi-value{ font-size:24px; }
+}
+@media (max-width: 480px){
+  .kpi-value{ font-size:20px; }
+  .brand-top,.brand-bottom{ font-size:16px; }
+}
+
+/* table polish */
+.table td:last-child .btn-group{ gap:6px; }

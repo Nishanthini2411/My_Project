@@ -1,0 +1,76 @@
+:root {
+  /* Surfaces & ink */
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #64748b;
+  --line: #e5e7eb;
+
+  /* Brand */
+  --brand: #4f46e5; /* indigo-600 */
+  --brand-600: #4338ca; /* indigo-700 */
+  --brand-50: #eef2ff;
+
+  /* Accents */
+  --ok: #10b981; /* green-500 */
+  --warn: #f59e0b; /* amber-500 */
+  --err: #ef4444; /* red-500 */
+
+  /* Radii & shadows */
+  --radius: 14px;
+  --shadow-xs: 0 2px 8px rgba(2, 6, 23, 0.05);
+  --shadow-sm: 0 6px 18px rgba(2, 6, 23, 0.08);
+  --shadow-md: 0 18px 44px rgba(2, 6, 23, 0.12);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.table > thead {
+  background: #fafafa;
+}
+.table th {
+  font-weight: 600;
+  color: #111827;
+}
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+/* Status pills */
+.badge.rounded-pill {
+  padding: 0.5rem 0.75rem;
+  font-weight: 600;
+}
+.badge.status-paid {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+.badge.status-pending {
+  background: #fffbeb;
+  color: #92400e;
+  border: 1px solid #fde68a;
+}
+.badge.status-unpaid {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
